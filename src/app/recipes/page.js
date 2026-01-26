@@ -1,8 +1,12 @@
+import PageContainer from "../../components/PageContainer";
+
 export default function RecipesPage() {
   return (
-    <main className="p-8">
+    <PageContainer>
       <h1 className="text-2xl font-bold">Recipes</h1>
-      <p className="mt-2">Search results will appear here.</p>
-    </main>
+      <p className="mt-2">
+        Search results will appear here.
+      </p>
+    </PageContainer>
   );
 }
