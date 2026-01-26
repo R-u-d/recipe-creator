@@ -1,17 +1,14 @@
+// src/components/RecipeCard.js
 import Link from "next/link";
 
 export default function RecipeCard({ recipe }) {
   return (
-    <div className="border rounded-lg p-4 bg-white shadow-sm">
-      <h2 className="text-xl font-semibold">
-        {recipe.name}
-      </h2>
-      <p className="mt-2 text-gray-600">
-        {recipe.description}
-      </p>
+    <div className="border rounded-lg p-4 shadow hover:shadow-lg transition">
+      <h2 className="text-lg font-bold">{recipe.name}</h2>
+      <p className="text-gray-600 mt-2">{recipe.description}</p>
       <Link
         href={`/recipes/${recipe.id}`}
-        className="inline-block mt-4 text-blue-600 hover:underline"
+        className="text-blue-500 hover:underline mt-4 block"
       >
         View Recipe
       </Link>
