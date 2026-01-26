@@ -1,4 +1,3 @@
-// src/app/recipes/[id]/page.js
 import PageContainer from "../../../components/PageContainer";
 import pool from "../../../utils/db";
 import { notFound } from "next/navigation";

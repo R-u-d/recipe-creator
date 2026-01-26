@@ -1,4 +1,3 @@
-// src/components/RecipeCard.js
 import Link from "next/link";
 
 export default function RecipeCard({ recipe }) {
